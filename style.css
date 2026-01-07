@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    padding-bottom: 40px;
+    background-color: rgba(51, 48, 48, 0.2);
+    box-shadow: 5px 2px black;
+}
+
+.main {
+    margin-top: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#export {
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+.export {
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+}
+
+#debug {
+    margin-top: 20px;
+}
